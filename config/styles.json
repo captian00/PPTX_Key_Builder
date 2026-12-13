@@ -1,0 +1,5 @@
+{
+  "title": { "font": "Calibri", "size": 36, "bold": true, "color": "1F3864" },
+  "body":  { "font": "Calibri", "size": 20, "bold": false, "color": "262626" },
+  "animation": { "enabled": false, "type": "fade", "duration_ms": 500 }
+}

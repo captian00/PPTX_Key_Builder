@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# File người dùng: chỉ giữ .gitkeep
+input/*
+content/*
+keys/*
+pptx-key/*
+!input/.gitkeep
+!content/.gitkeep
+!keys/.gitkeep
+!pptx-key/.gitkeep
